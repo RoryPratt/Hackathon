@@ -1,14 +1,19 @@
 function Gamey() {
 	return (
-		<div style={{ width: "100vw", height: "100vh", margin: 0 }}>
+		<div
+			style={{
+				width: "100%",
+				minHeight: "100vh",
+				display: "flex",
+				justifyContent: "center",
+				alignItems: "center",
+				margin: 0,
+			}}
+		>
 			<iframe
-				src="/game/HSHacks 2026gd.html"
+				src="/game/export.html"
 				title="Godot Game"
-				style={{
-					width: "100%",
-					height: "100%",
-					border: "none",
-				}}
+				className="iframe-container"
 			/>
 		</div>
 	);
