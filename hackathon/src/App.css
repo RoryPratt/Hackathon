@@ -1,0 +1,35 @@
+.icon {
+	width: 35px;
+	height: 35px;
+}
+
+body {
+	overflow-x: hidden;
+	background-image: url("./assets/full.png");
+	background-size: cover;
+}
+
+.light-grey {
+	background-color: #e0e0eb;
+}
+
+.bg-trans {
+	background: rgba(255, 255, 255, 0.5);
+}
+
+.button-sizer {
+	width: 800px;
+	height: 800px;
+}
+
+.space {
+	margin-top: 0;
+	margin-left: 50px;
+	margin-bottom: 0;
+}
+
+.person-image {
+	width: 200px;
+	height: auto;
+	margin-top: 50px;
+}
